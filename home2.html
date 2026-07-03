@@ -16,20 +16,25 @@
     .home2-hero-enhanced {
       background: linear-gradient(to right, rgba(255, 255, 255, 0.95) 40%, rgba(255, 255, 255, 0.4) 70%, rgba(255, 255, 255, 0) 100%), url('assets/images/newherohome3.jfif') no-repeat center center / cover !important;
     }
+
     [data-theme="dark"] .home2-hero-enhanced {
       background: linear-gradient(to right, rgba(9, 13, 22, 0.95) 40%, rgba(9, 13, 22, 0.4) 70%, rgba(9, 13, 22, 0) 100%), url('assets/images/newherohome3.jfif') no-repeat center center / cover !important;
     }
+
     /* RTL Layout overrides */
     html[dir="rtl"] .home2-hero-enhanced {
       background: linear-gradient(to left, rgba(255, 255, 255, 0.95) 40%, rgba(255, 255, 255, 0.4) 70%, rgba(255, 255, 255, 0) 100%), url('assets/images/newherohome3.jfif') no-repeat center center / cover !important;
     }
+
     html[dir="rtl"][data-theme="dark"] .home2-hero-enhanced {
       background: linear-gradient(to left, rgba(9, 13, 22, 0.95) 40%, rgba(9, 13, 22, 0.4) 70%, rgba(9, 13, 22, 0) 100%), url('assets/images/newherohome3.jfif') no-repeat center center / cover !important;
     }
+
     @media (max-width: 991.98px) {
       .home2-hero-enhanced {
         background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.85)), url('assets/images/newherohome3.jfif') no-repeat center center / cover !important;
       }
+
       [data-theme="dark"] .home2-hero-enhanced {
         background: linear-gradient(rgba(9, 13, 22, 0.9), rgba(9, 13, 22, 0.85)), url('assets/images/newherohome3.jfif') no-repeat center center / cover !important;
       }
@@ -50,7 +55,8 @@
           <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
           <li class="nav-item"><a class="nav-link active" href="home2.html">Home 2</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Audiology</a></li>
+          <li class="nav-item"><a class="nav-link" href="hearing-hub.html">Hearing Hub</a></li>
           <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
           <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
           <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
@@ -75,7 +81,8 @@
               <img src="assets/images/hearing_aid_hero.png" alt="Modern hearing aid device" class="home2-hero-img"
                 loading="lazy">
               <!-- Floating Card: Certified Specialists -->
-              <div class="home2-hero-float-card" style="bottom: -16px; left: -20px; animation: floatBadge 3s ease-in-out infinite;">
+              <div class="home2-hero-float-card"
+                style="bottom: -16px; left: -20px; animation: floatBadge 3s ease-in-out infinite;">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5"
                   stroke-linecap="round" stroke-linejoin="round">
                   <path d="m9 12 2 2 4-4" />
@@ -121,42 +128,63 @@
         </div>
       </div>
     </section>
-    <!-- Advantages Grid -->
-    <section class="py-5 bg-light text-center">
-      <div class="container">
-        <h2 class="h3 mb-4">The Sono Advantage</h2>
-        <div class="row g-4 justify-content-center">
-          <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 d-flex flex-column align-items-center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" class="mb-3">
-                <path d="M12 2v20" />
-                <path d="M5 12h14" />
-              </svg>
-              <h3 class="h5">Free Trial</h3>
-              <p class="text-muted">Try our hearing aids risk‑free for 30 days.</p>
-            </div>
+    <!-- Redesigned Advantages Section -->
+    <section class="py-5 bg-white advantages-layout">
+      <div class="container py-4">
+        <div class="row align-items-center g-5">
+          <!-- Left: Introduction Col -->
+          <div class="col-lg-4 text-start">
+            <span class="text-primary fw-bold text-uppercase tracking-wider d-inline-block mb-2"
+              style="font-size: 0.85rem; letter-spacing: 0.05em;">✦ Why Choose Us</span>
+            <h2 class="h2 fw-bold mb-3" style="color: var(--text);">The Sono Advantage</h2>
+            <p class="text-muted mb-4">We are dedicated to providing premium care, advanced technology, and flexible
+              options tailored to support your journey to better hearing.</p>
+            <a href="services.html" class="btn btn-primary">Explore Our Care</a>
           </div>
-          <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 d-flex flex-column align-items-center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" class="mb-3">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M12 8v4l3 3" />
-              </svg>
-              <h3 class="h5">Lifetime Support</h3>
-              <p class="text-muted">Ongoing audiology care for life.</p>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 d-flex flex-column align-items-center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" class="mb-3">
-                <path d="M4 4h16v16H4z" />
-                <path d="M9 9h6v6H9z" />
-              </svg>
-              <h3 class="h5">Financing Options</h3>
-              <p class="text-muted">Flexible payment plans available.</p>
+          <!-- Right: Grid of Cards -->
+          <div class="col-lg-8">
+            <div class="row g-4">
+              <div class="col-md-4 col-sm-6">
+                <div class="advantage-card-modern d-flex flex-column align-items-center text-center">
+                  <div class="advantage-icon-wrapper">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                      <path d="m9 11 2 2 4-4"></path>
+                    </svg>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2" style="color: var(--text);">Free Trial</h3>
+                  <p class="text-muted mb-0 small">Try our hearing aids risk‑free for 30 days at home.</p>
+                </div>
+              </div>
+              <div class="col-md-4 col-sm-6">
+                <div class="advantage-card-modern d-flex flex-column align-items-center text-center">
+                  <div class="advantage-icon-wrapper">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                      <path
+                        d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z">
+                      </path>
+                    </svg>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2" style="color: var(--text);">Lifetime Support</h3>
+                  <p class="text-muted mb-0 small">Ongoing professional care and tune-ups for life.</p>
+                </div>
+              </div>
+              <div class="col-md-4 col-sm-12">
+                <div class="advantage-card-modern d-flex flex-column align-items-center text-center">
+                  <div class="advantage-icon-wrapper">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                      <line x1="1" y1="10" x2="23" y2="10"></line>
+                    </svg>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2" style="color: var(--text);">Financing Options</h3>
+                  <p class="text-muted mb-0 small">Flexible payment and pricing plans built for you.</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -168,69 +196,93 @@
         <div class="row align-items-center g-5">
           <div class="col-lg-6">
             <div class="position-relative">
-              <div class="tech-img-bg-blur" style="position: absolute; inset: -15px; background: radial-gradient(circle, rgba(var(--primary-rgb), 0.15), transparent 70%); filter: blur(30px); z-index: 1;"></div>
-              <img src="assets/images/hearing_technology.png" alt="Advanced hearing technology"
-                class="img-fluid rounded-4 shadow-lg position-relative" style="border: 1px solid var(--card-border); z-index: 2; width: 100%; height: auto; object-fit: cover;">
+              <div class="tech-img-bg-blur"
+                style="position: absolute; inset: -15px; background: radial-gradient(circle, rgba(var(--primary-rgb), 0.15), transparent 70%); filter: blur(30px); z-index: 1;">
+              </div>
+              <img src="assets/images/advanced.png" alt="Advanced hearing technology"
+                class="img-fluid rounded-4 shadow-lg position-relative"
+                style="border: 1px solid var(--card-border); z-index: 2; width: 100%; height: auto; object-fit: cover;">
             </div>
           </div>
           <div class="col-lg-6">
-            <span class="text-primary fw-bold text-uppercase tracking-wider" style="font-size: 0.85rem; letter-spacing: 0.05em;">✦ Cutting‑Edge Innovation</span>
+            <span class="text-primary fw-bold text-uppercase tracking-wider"
+              style="font-size: 0.85rem; letter-spacing: 0.05em;">✦ Cutting‑Edge Innovation</span>
             <h2 class="display-5 fw-bold mt-2 mb-3" style="line-height: 1.2;">Advanced Technology</h2>
-            <p class="lead text-muted mb-3" style="font-size: 1rem;">State-of-the-art diagnostics and smart features tailored to your active lifestyle.</p>
+            <p class="lead text-muted mb-3" style="font-size: 1rem;">State-of-the-art diagnostics and smart features
+              tailored to your active lifestyle.</p>
 
             <div class="d-flex flex-column gap-2">
               <!-- Item 1 -->
-              <div class="tech-item-hover d-flex align-items-center gap-3 p-2.5 rounded-4" style="padding: 0.75rem 1rem;">
-                <div class="text-primary bg-primary bg-opacity-10 p-2.5 rounded-3 d-flex align-items-center justify-content-center" style="width: 46px; height: 46px; flex-shrink: 0;">
+              <div class="tech-item-hover d-flex align-items-center gap-3 p-2.5 rounded-4"
+                style="padding: 0.75rem 1rem;">
+                <div
+                  class="text-primary bg-primary bg-opacity-10 p-2.5 rounded-3 d-flex align-items-center justify-content-center"
+                  style="width: 46px; height: 46px; flex-shrink: 0;">
                   <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <circle cx="12" cy="12" r="10" />
                     <path d="M12 16v-4m0-4h.01" />
                   </svg>
                 </div>
                 <div>
-                  <h4 class="h6 fw-bold mb-0.5" style="color: var(--text); font-size: 0.95rem; margin-bottom: 2px;">AI Sound Processing</h4>
+                  <h4 class="h6 fw-bold mb-0.5" style="color: var(--text); font-size: 0.95rem; margin-bottom: 2px;">AI
+                    Sound Processing</h4>
                   <p class="small text-muted mb-0" style="font-size: 0.82rem;">Real-time ambient noise adaptation.</p>
                 </div>
               </div>
-              
+
               <!-- Item 2 -->
-              <div class="tech-item-hover d-flex align-items-center gap-3 p-2.5 rounded-4" style="padding: 0.75rem 1rem;">
-                <div class="text-primary bg-primary bg-opacity-10 p-2.5 rounded-3 d-flex align-items-center justify-content-center" style="width: 46px; height: 46px; flex-shrink: 0;">
+              <div class="tech-item-hover d-flex align-items-center gap-3 p-2.5 rounded-4"
+                style="padding: 0.75rem 1rem;">
+                <div
+                  class="text-primary bg-primary bg-opacity-10 p-2.5 rounded-3 d-flex align-items-center justify-content-center"
+                  style="width: 46px; height: 46px; flex-shrink: 0;">
                   <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
                   </svg>
                 </div>
                 <div>
-                  <h4 class="h6 fw-bold mb-0.5" style="color: var(--text); font-size: 0.95rem; margin-bottom: 2px;">Bluetooth Streaming</h4>
-                  <p class="small text-muted mb-0" style="font-size: 0.82rem;">Seamless connection to smartphones and TVs.</p>
+                  <h4 class="h6 fw-bold mb-0.5" style="color: var(--text); font-size: 0.95rem; margin-bottom: 2px;">
+                    Bluetooth Streaming</h4>
+                  <p class="small text-muted mb-0" style="font-size: 0.82rem;">Seamless connection to smartphones and
+                    TVs.</p>
                 </div>
               </div>
-              
+
               <!-- Item 3 -->
-              <div class="tech-item-hover d-flex align-items-center gap-3 p-2.5 rounded-4" style="padding: 0.75rem 1rem;">
-                <div class="text-primary bg-primary bg-opacity-10 p-2.5 rounded-3 d-flex align-items-center justify-content-center" style="width: 46px; height: 46px; flex-shrink: 0;">
+              <div class="tech-item-hover d-flex align-items-center gap-3 p-2.5 rounded-4"
+                style="padding: 0.75rem 1rem;">
+                <div
+                  class="text-primary bg-primary bg-opacity-10 p-2.5 rounded-3 d-flex align-items-center justify-content-center"
+                  style="width: 46px; height: 46px; flex-shrink: 0;">
                   <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <rect x="2" y="7" width="16" height="10" rx="2" ry="2" />
                     <path d="M22 11v2M6 7v10" />
                   </svg>
                 </div>
                 <div>
-                  <h4 class="h6 fw-bold mb-0.5" style="color: var(--text); font-size: 0.95rem; margin-bottom: 2px;">Rechargeable Battery</h4>
-                  <p class="small text-muted mb-0" style="font-size: 0.82rem;">Up to 24 hours of usage on a single charge.</p>
+                  <h4 class="h6 fw-bold mb-0.5" style="color: var(--text); font-size: 0.95rem; margin-bottom: 2px;">
+                    Rechargeable Battery</h4>
+                  <p class="small text-muted mb-0" style="font-size: 0.82rem;">Up to 24 hours of usage on a single
+                    charge.</p>
                 </div>
               </div>
-              
+
               <!-- Item 4 -->
-              <div class="tech-item-hover d-flex align-items-center gap-3 p-2.5 rounded-4" style="padding: 0.75rem 1rem;">
-                <div class="text-primary bg-primary bg-opacity-10 p-2.5 rounded-3 d-flex align-items-center justify-content-center" style="width: 46px; height: 46px; flex-shrink: 0;">
+              <div class="tech-item-hover d-flex align-items-center gap-3 p-2.5 rounded-4"
+                style="padding: 0.75rem 1rem;">
+                <div
+                  class="text-primary bg-primary bg-opacity-10 p-2.5 rounded-3 d-flex align-items-center justify-content-center"
+                  style="width: 46px; height: 46px; flex-shrink: 0;">
                   <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <circle cx="12" cy="12" r="10" />
                     <path d="m9 12 2 2 4-4" />
                   </svg>
                 </div>
                 <div>
-                  <h4 class="h6 fw-bold mb-0.5" style="color: var(--text); font-size: 0.95rem; margin-bottom: 2px;">Invisible Fit</h4>
-                  <p class="small text-muted mb-0" style="font-size: 0.82rem;">Custom-molded design for ultimate comfort.</p>
+                  <h4 class="h6 fw-bold mb-0.5" style="color: var(--text); font-size: 0.95rem; margin-bottom: 2px;">
+                    Invisible Fit</h4>
+                  <p class="small text-muted mb-0" style="font-size: 0.82rem;">Custom-molded design for ultimate
+                    comfort.</p>
                 </div>
               </div>
             </div>
@@ -238,61 +290,75 @@
         </div>
       </div>
     </section>
-    <!-- Pricing Packages -->
-    <section class="py-5 bg-light">
-      <div class="container">
-        <h2 class="text-center mb-4">Hearing Aid Packages</h2>
-        <div class="row g-4">
-          <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
-            <div class="card h-100">
-              <div class="card-body text-center">
-                <h3 class="card-title">Essential Plan</h3>
-                <p class="card-text">Basic hearing aid with essential features.</p>
-                <p class="display-6 fw-bold">$299</p><a href="services.html" class="btn btn-secondary pricing-btn w-100">Select</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
-            <div class="card glass h-100 border-primary" style="border-width:2px;">
-              <div class="card-body text-center">
-                <h3 class="card-title">Advanced Plan</h3>
-                <p class="card-text">All‑in‑one solution with AI processing.</p>
-                <p class="display-6 fw-bold">$599</p><a href="services.html" class="btn btn-primary pricing-btn w-100">Most Popular</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12 mx-auto">
-            <div class="card h-100">
-              <div class="card-body text-center">
-                <h3 class="card-title">Premium Plan</h3>
-                <p class="card-text">Full feature set with lifetime support.</p>
-                <p class="display-6 fw-bold">$899</p><a href="services.html" class="btn btn-secondary pricing-btn w-100">Select</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+
     <!-- Specialists -->
     <section class="py-5 bg-white">
       <div class="container">
-        <h2 class="text-center mb-4">Meet Our Specialists</h2>
+        <div class="text-center mb-5">
+          <span class="text-primary fw-bold text-uppercase tracking-wider" style="font-size: 0.85rem;">Expert
+            Care</span>
+          <h2 class="display-5 fw-bold mt-2">Meet Our Specialists</h2>
+          <p class="text-muted mx-auto" style="max-width: 600px;">Our board-certified audiology experts bring years of
+            clinical experience and a patient-first approach to your care.</p>
+        </div>
         <div class="row g-4 justify-content-center">
-          <div class="col-md-5">
-            <div class="card glass h-100">
-              <div class="card-body text-center"><img src="assets/images/dr_jane_smith.png" alt="Dr. Jane Smith"
-                  class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit:cover;">
-                <h3 class="card-title">Dr. Jane Smith</h3>
-                <p class="card-text">Chief Audiologist – 15 years experience.</p>
+          <!-- Specialist 1 -->
+          <div class="col-lg-5 col-md-6">
+            <div class="card glass h-100 border-0 shadow-sm overflow-hidden"
+              style="transition: transform 0.3s ease, box-shadow 0.3s ease; border-radius: 16px;">
+              <div class="card-body text-center p-4">
+                <div class="position-relative d-inline-block mb-3">
+                  <img src="assets/images/dr_jane_smith.png" alt="Dr. Jane Smith" class="img-fluid rounded-circle"
+                    style="width:130px; height:130px; object-fit:cover; border: 4px solid rgba(var(--primary-rgb), 0.1);">
+                  <span
+                    class="badge bg-primary text-white position-absolute bottom-0 start-50 translate-middle-x px-3 py-1 rounded-pill"
+                    style="font-size: 0.75rem;">15+ Yrs Exp</span>
+                </div>
+                <h3 class="h4 fw-bold mb-1" style="color: var(--text);">Dr. Jane Smith</h3>
+                <p class="text-primary fw-medium mb-3" style="font-size: 0.9rem;">Chief Audiologist & Founder</p>
+                <p class="text-muted small mb-4">Dedicated to helping patients reconnect with their world through
+                  personalized hearing care solutions, diagnostics, and advanced digital device fittings.</p>
+                <div class="d-flex justify-content-center gap-4 border-top pt-3">
+                  <div class="text-center">
+                    <span class="d-block mb-1" style="font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); font-weight: 600;">Specialty</span>
+                    <span class="small fw-semibold" style="font-size: 0.85rem; color: var(--text);">Hearing Technology</span>
+                  </div>
+                  <div class="vr" style="opacity: 0.15; color: var(--text);"></div>
+                  <div class="text-center">
+                    <span class="d-block mb-1" style="font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); font-weight: 600;">Education</span>
+                    <span class="small fw-semibold" style="font-size: 0.85rem; color: var(--text);">Au.D. Stanford</span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-          <div class="col-md-5">
-            <div class="card glass h-100">
-              <div class="card-body text-center"><img src="assets/images/dr_sarah_johnson.png" alt="Dr. Sarah Johnson"
-                  class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit:cover;">
-                <h3 class="card-title">Dr. Sarah Johnson</h3>
-                <p class="card-text">Tinnitus Specialist – Sound therapy expert.</p>
+          <!-- Specialist 2 -->
+          <div class="col-lg-5 col-md-6">
+            <div class="card glass h-100 border-0 shadow-sm overflow-hidden"
+              style="transition: transform 0.3s ease, box-shadow 0.3s ease; border-radius: 16px;">
+              <div class="card-body text-center p-4">
+                <div class="position-relative d-inline-block mb-3">
+                  <img src="assets/images/dr_sarah_johnson.png" alt="Dr. Sarah Johnson" class="img-fluid rounded-circle"
+                    style="width:130px; height:130px; object-fit:cover; border: 4px solid rgba(var(--primary-rgb), 0.1);">
+                  <span
+                    class="badge bg-primary text-white position-absolute bottom-0 start-50 translate-middle-x px-3 py-1 rounded-pill"
+                    style="font-size: 0.75rem;">Therapy Expert</span>
+                </div>
+                <h3 class="h4 fw-bold mb-1" style="color: var(--text);">Dr. Sarah Johnson</h3>
+                <p class="text-primary fw-medium mb-3" style="font-size: 0.9rem;">Tinnitus Specialist</p>
+                <p class="text-muted small mb-4">Focused on providing effective relief strategies, customized sound
+                  therapy programs, and compassionate counseling for tinnitus management.</p>
+                <div class="d-flex justify-content-center gap-4 border-top pt-3">
+                  <div class="text-center">
+                    <span class="d-block mb-1" style="font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); font-weight: 600;">Specialty</span>
+                    <span class="small fw-semibold" style="font-size: 0.85rem; color: var(--text);">Tinnitus Therapy</span>
+                  </div>
+                  <div class="vr" style="opacity: 0.15; color: var(--text);"></div>
+                  <div class="text-center">
+                    <span class="d-block mb-1" style="font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); font-weight: 600;">Education</span>
+                    <span class="small fw-semibold" style="font-size: 0.85rem; color: var(--text);">Ph.D. Johns Hopkins</span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -302,69 +368,130 @@
     <!-- Testimonials -->
     <section class="py-5 bg-light">
       <div class="container">
-        <h2 class="text-center mb-4">Patient Success Stories</h2>
+        <div class="text-center mb-5">
+          <span class="text-primary fw-bold text-uppercase tracking-wider" style="font-size: 0.85rem;">Reviews</span>
+          <h2 class="display-5 fw-bold mt-2">Patient Success Stories</h2>
+          <p class="text-muted mx-auto" style="max-width: 600px;">Hear directly from the patients whose lives have been
+            transformed through our customized treatments and support.</p>
+        </div>
         <div class="row g-4">
-          <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 text-center"><img src="assets/images/sarah_k.png"
-                alt="Sarah K" class="rounded-circle mb-3" style="width:80px; height:80px; object-fit:cover;">
-              <p class="mb-1"><strong>"Life‑changing!"</strong></p>
-              <p class="text-muted">Sarah K – hearing aid user.</p>
+          <!-- Testimonial 1 -->
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="p-4 bg-white rounded-4 shadow-sm h-100 d-flex flex-column text-center">
+              <div class="mb-3">
+                <span class="text-warning">★</span><span class="text-warning">★</span><span
+                  class="text-warning">★</span><span class="text-warning">★</span><span class="text-warning">★</span>
+              </div>
+              <p class="mb-2 fw-bold" style="color: var(--text);">"Life‑changing decision!"</p>
+              <p class="text-muted small mb-4 flex-grow-1">"I was hesitant about getting hearing aids, but the 30-day
+                risk-free trial completely convinced me. The clarity of speech in noisy rooms is incredible, and I can
+                finally enjoy family dinners again without straining."</p>
+              <div class="d-flex align-items-center justify-content-center gap-3 border-top pt-3 mt-auto">
+                <img src="assets/images/sarah_k.png" alt="Sarah K." class="rounded-circle"
+                  style="width:48px; height:48px; object-fit:cover; border: 2px solid rgba(var(--primary-rgb), 0.1);">
+                <div class="text-start">
+                  <span class="d-block fw-bold small" style="color: var(--text);">Sarah K.</span>
+                  <span class="text-muted" style="font-size: 0.75rem;">Verified Patient • Essential Plan</span>
+                </div>
+              </div>
             </div>
           </div>
-          <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 text-center"><img src="assets/images/mark_t.png"
-                alt="Mark T" class="rounded-circle mb-3" style="width:80px; height:80px; object-fit:cover;">
-              <p class="mb-1"><strong>"Professional & friendly"</strong></p>
-              <p class="text-muted">Mark T – tinnitus patient.</p>
+          <!-- Testimonial 2 -->
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="p-4 bg-white rounded-4 shadow-sm h-100 d-flex flex-column text-center">
+              <div class="mb-3">
+                <span class="text-warning">★</span><span class="text-warning">★</span><span
+                  class="text-warning">★</span><span class="text-warning">★</span><span class="text-warning">★</span>
+              </div>
+              <p class="mb-2 fw-bold" style="color: var(--text);">"Professional & friendly"</p>
+              <p class="text-muted small mb-4 flex-grow-1">"Living with constant tinnitus was exhausting. Dr. Johnson
+                designed a custom sound therapy program that gave me my quiet evenings back. The clinic team is
+                supportive, warm, and highly knowledgeable."</p>
+              <div class="d-flex align-items-center justify-content-center gap-3 border-top pt-3 mt-auto">
+                <img src="assets/images/mark_t.png" alt="Mark T." class="rounded-circle"
+                  style="width:48px; height:48px; object-fit:cover; border: 2px solid rgba(var(--primary-rgb), 0.1);">
+                <div class="text-start">
+                  <span class="d-block fw-bold small" style="color: var(--text);">Mark T.</span>
+                  <span class="text-muted" style="font-size: 0.75rem;">Verified Patient • Tinnitus Relief</span>
+                </div>
+              </div>
             </div>
           </div>
-          <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 text-center"><img src="assets/images/lina_p.png"
-                alt="Lina P" class="rounded-circle mb-3" style="width:80px; height:80px; object-fit:cover;">
-              <p class="mb-1"><strong>"Quiet evenings again"</strong></p>
-              <p class="text-muted">Lina P – tinnitus relief patient.</p>
+          <!-- Testimonial 3 -->
+          <div class="col-lg-4 col-md-6 col-sm-12 mx-auto">
+            <div class="p-4 bg-white rounded-4 shadow-sm h-100 d-flex flex-column text-center">
+              <div class="mb-3">
+                <span class="text-warning">★</span><span class="text-warning">★</span><span
+                  class="text-warning">★</span><span class="text-warning">★</span><span class="text-warning">★</span>
+              </div>
+              <p class="mb-2 fw-bold" style="color: var(--text);">"Highly recommend Sono!"</p>
+              <p class="text-muted small mb-4 flex-grow-1">"The premium invisible fit design is so comfortable I forget
+                I am wearing it. Connecting it to my smartphone via Bluetooth is seamless. The ongoing tune-ups and
+                support are top-tier!"</p>
+              <div class="d-flex align-items-center justify-content-center gap-3 border-top pt-3 mt-auto">
+                <img src="assets/images/lina_p.png" alt="Lina P." class="rounded-circle"
+                  style="width:48px; height:48px; object-fit:cover; border: 2px solid rgba(var(--primary-rgb), 0.1);">
+                <div class="text-start">
+                  <span class="d-block fw-bold small" style="color: var(--text);">Lina P.</span>
+                  <span class="text-muted" style="font-size: 0.75rem;">Verified Patient • Premium Plan</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <!-- CTA Banner -->
-    <section class="py-5 bg-light text-center">
-      <div class="container">
-        <h2 class="h3 mb-4">Our Community Impact</h2>
-        <p class="lead mb-5">Empowering lives through better hearing. See how we've made a difference.</p>
+    <!-- Redesigned Community Impact Section -->
+    <section class="py-5 impact-gradient-section text-center text-white">
+      <div class="container py-4">
+        <span class="text-secondary fw-bold text-uppercase tracking-wider d-inline-block mb-2"
+          style="font-size: 0.85rem; letter-spacing: 0.05em;">✦ Making a Difference</span>
+        <h2 class="h2 fw-bold text-white mb-3">Our Community Impact</h2>
+        <p class="lead text-white-50 mb-5" style="max-width: 600px; margin: 0 auto;">Empowering lives through better
+          hearing. See how we've made a difference.</p>
         <div class="row g-4 justify-content-center">
           <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 d-flex flex-column align-items-center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" class="mb-3">
-                <path d="M12 2v20" />
-                <path d="M5 12h14" />
-              </svg>
-              <h3 class="h5 mt-3">10,000+</h3>
-              <p class="text-muted mb-0">Patients Served</p>
+            <div class="impact-stat-card-glass d-flex flex-column align-items-center">
+              <div class="impact-icon-wrapper">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div class="impact-stat-number">10,000+</div>
+              <p class="text-white-50 mb-0 small">Patients Served</p>
             </div>
           </div>
           <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 d-flex flex-column align-items-center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" class="mb-3">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M14 9l-5 5l-3-3" />
-              </svg>
-              <h3 class="h5 mt-3">95%</h3>
-              <p class="text-muted mb-0">Satisfaction Rate</p>
+            <div class="impact-stat-card-glass d-flex flex-column align-items-center">
+              <div class="impact-icon-wrapper">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
+              </div>
+              <div class="impact-stat-number">95%</div>
+              <p class="text-white-50 mb-0 small">Satisfaction Rate</p>
             </div>
           </div>
           <div class="col-md-4">
-            <div class="p-4 bg-white rounded-3 shadow-sm h-100 d-flex flex-column align-items-center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" class="mb-3">
-                <path d="M4 4h16v16H4z" />
-                <path d="M9 9h6v6H9z" />
-              </svg>
-              <h3 class="h5 mt-3">5 Years</h3>
-              <p class="text-muted mb-0">In Service</p>
+            <div class="impact-stat-card-glass d-flex flex-column align-items-center">
+              <div class="impact-icon-wrapper">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                  <path d="M4 22h16"></path>
+                  <path d="M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34"></path>
+                  <path d="M12 2a6 6 0 0 1 6 6v3.5a6 6 0 0 1-6 6 6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z"></path>
+                </svg>
+              </div>
+              <div class="impact-stat-number">5 Years</div>
+              <p class="text-white-50 mb-0 small">In Service</p>
             </div>
           </div>
         </div>
@@ -407,7 +534,7 @@
           <ul class="list-unstyled">
             <li><a href="index.html" class="text-decoration-none">Home</a></li>
             <li><a href="about.html" class="text-decoration-none">About</a></li>
-            <li><a href="services.html" class="text-decoration-none">Services</a></li>
+            <li><a href="services.html" class="text-decoration-none">Audiology</a></li>
           </ul>
         </div>
         <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
