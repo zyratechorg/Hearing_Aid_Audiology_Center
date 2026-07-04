@@ -7,8 +7,14 @@ html[dir="rtl"] {
 
 /* Adjust Bootstrap navigation spacing for RTL */
 html[dir="rtl"] .navbar-nav .nav-link {
-  margin-left: 0;
-  margin-right: 0.5rem;
+  margin-left: 0.5rem !important;
+  margin-right: 0.5rem !important;
+}
+
+/* Balance header action spacing on the left edge */
+html[dir="rtl"] .header-actions {
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
 }
 
 /* Ensure text alignment defaults to right where appropriate */
@@ -29,6 +35,7 @@ html[dir="rtl"] .me-auto {
   margin-right: 0 !important;
   margin-left: auto !important;
 }
+
 
 /* Add any additional RTL specific overrides here */
 
