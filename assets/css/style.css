@@ -180,7 +180,10 @@ p {
   box-shadow: 0 1px 0 0 rgba(0, 0, 0, 0.05);
   border-bottom: 1px solid var(--card-border);
   z-index: 1000;
-  padding: 0.75rem 0;
+  height: 71px !important; /* 70px inner height + 1px border */
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
   transition: background var(--transition), border-color var(--transition);
 }
 
@@ -195,6 +198,7 @@ p {
   justify-content: space-between;
   align-items: center;
   padding: 0 1.5rem;
+  height: 100% !important;
 }
 
 .logo {
@@ -821,15 +825,20 @@ section[style*="background:var(--primary)"] {
   }
 }
 
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
 
   /* Bootstrap navigation toggle adjustments */
   .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    left: 1.5rem;
+    right: 1.5rem;
+    z-index: 1000;
     background: var(--card-bg);
     border: 1px solid var(--card-border);
     border-radius: 12px;
     padding: 1.5rem;
-    margin-top: 1rem;
+    margin-top: 0.5rem;
     box-shadow: var(--shadow-md);
   }
 
@@ -851,9 +860,8 @@ section[style*="background:var(--primary)"] {
   }
 
   .navbar .container {
-    width: 100%;
-    max-width: 100%;
-    padding: 0 1rem;
+    padding: 0 1.5rem;
+    position: relative;
   }
 }
 
